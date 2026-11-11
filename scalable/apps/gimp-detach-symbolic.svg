@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="gimp-detach-symbolic.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="2.0633155"
+     inkscape:cx="63.974705"
+     inkscape:cy="83.603307"
+     inkscape:window-width="1920"
+     inkscape:window-height="992"
+     inkscape:window-x="0"
+     inkscape:window-y="20"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1"
+     showguides="true">
+    <sodipodi:guide
+       position="64.459362,141.57039"
+       orientation="1,0"
+       id="guide2"
+       inkscape:locked="false" />
+  </sodipodi:namedview>
+  <path
+     id="rect1"
+     style="fill:#bebebe;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+     d="m 26.246299,92.084801 h 79.334071 c 1.11545,0 2.01345,0.898001 2.01345,2.013456 v 10.997453 c 0,1.11545 -0.898,2.01345 -2.01345,2.01345 H 26.246299 c -1.115455,0 -2.013457,-0.898 -2.013457,-2.01345 V 94.098257 c 0,-1.115455 0.898002,-2.013456 2.013457,-2.013456 z"
+     transform="translate(-1.913331,-1.6104185)" />
+  <path
+     id="rect2"
+     style="fill:#bebebe;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;paint-order:markers stroke fill"
+     d="M 66.109327,24.111677 107.10917,79.772386 25.080993,79.89355 Z"
+     sodipodi:nodetypes="cccc"
+     transform="translate(-1.913331,-1.6104185)" />
+</svg>
