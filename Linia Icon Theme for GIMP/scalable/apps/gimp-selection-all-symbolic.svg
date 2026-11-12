@@ -35,7 +35,7 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
      inkscape:zoom="5.8359375"
-     inkscape:cx="64"
+     inkscape:cx="63.914324"
      inkscape:cy="64"
      inkscape:window-width="1920"
      inkscape:window-height="992"
@@ -44,7 +44,7 @@
      inkscape:window-maximized="1"
      inkscape:current-layer="svg1" />
   <path
-     style="fill:none;stroke:#bebebe;stroke-width:4.5;stroke-linecap:square;paint-order:markers stroke fill;stroke-dasharray:none"
+     style="fill:none;stroke:#bebebe;stroke-width:4.5;stroke-linecap:square;stroke-dasharray:none;paint-order:markers stroke fill"
      id="rect1"
      width="94.072289"
      height="94.072289"
@@ -52,5 +52,6 @@
      y="18.848728"
      inkscape:path-effect="#path-effect1"
      sodipodi:type="rect"
-     d="m 18.334671,26.688086 v -7.839358 h 7.839357 m 15.678715,0 h 15.678715 m 15.678715,0 h 15.678714 m 15.678713,0 h 7.83936 v 7.839358 m 0,15.678714 v 15.678715 m 0,15.678715 v 15.678715 m 0,15.678715 v 7.83936 h -7.83936 m -15.678713,0 H 73.210173 m -15.678715,0 H 41.852743 m -15.678715,0 h -7.839357 v -7.83936 m 0,-15.678715 V 73.72423 m 0,-15.678715 V 42.3668 m 0,-15.678714 v -7.839358" />
+     d="m 18.334671,26.688086 v -7.839358 h 7.839357 m 15.678715,0 h 15.678715 m 15.678715,0 h 15.678714 m 15.678713,0 h 7.83936 v 7.839358 m 0,15.678714 v 15.678715 m 0,15.678715 v 15.678715 m 0,15.678715 v 7.83936 h -7.83936 m -15.678713,0 H 73.210173 m -15.678715,0 H 41.852743 m -15.678715,0 h -7.839357 v -7.83936 m 0,-15.678715 V 73.72423 m 0,-15.678715 V 42.3668 m 0,-15.678714 v -7.839358"
+     transform="matrix(0.97740159,0,0,0.97740159,0.44916501,-0.05327521)" />
 </svg>

@@ -69,17 +69,23 @@
      inkscape:current-layer="svg1" />
   <path
      id="rect1"
-     transform="matrix(0.89248426,0,0,0.89248426,8.5576814,10.809226)"
-     d="m 13.365462,21.661758 v -8.124944 h 8.253458 m 16.506916,0 h 16.506916 m 16.506916,0 h 16.506917 m 16.506915,0 h 8.25346 v 8.124944 m 0,16.249888 v 16.249888 m 0,16.249888 V 86.66131 m 0,16.24989 v 8.12494 h -8.25346 m -16.506915,0 H 71.139668 m -16.506916,0 H 38.125836 m -16.506916,0 h -8.253458 l 0,-8.12494 m 0,-16.24989 V 70.411422 m 0,-16.249888 V 37.911646 m 0,-16.249888 v -8.124944"
-     style="fill:none;stroke:#bebebe;stroke-width:4.5;stroke-linecap:square;paint-order:markers stroke fill" />
-  <path
-     style="fill:none;stroke:#bebebe;stroke-width:6.5;stroke-linecap:round;stroke-dasharray:none;paint-order:markers stroke fill"
-     d="M 43.694779,47.293173 C 56.774654,59.059349 69.854529,70.825524 82.934404,82.5917"
-     id="path1"
-     transform="matrix(0.90282871,0,0,1.008364,7.8658805,0.14223068)" />
-  <path
-     style="fill:none;stroke:#bebebe;stroke-width:6.5;stroke-linecap:round;stroke-dasharray:none;paint-order:markers stroke fill"
-     d="M 43.694779,47.293173 C 56.774654,59.059349 69.854529,70.825524 82.934404,82.5917"
-     id="path2"
-     transform="matrix(-0.08712814,1.0039622,-0.89494747,-0.09774133,128.58763,8.4099499)" />
+     d="m 15.930318,26.531632 v -8.12538 h 8.253901 m 16.507799,0 h 16.507801 m 16.507799,0 H 90.21542 m 16.5078,0 h 8.2539 v 8.12538 m 0,16.250758 v 16.250758 m 0,16.250758 v 16.250758 m 0,16.250756 v 8.12538 h -8.2539 m -16.5078,0 H 73.707618 m -16.507799,0 H 40.692018 m -16.507799,0 h -8.253901 v -8.12538 m 0,-16.250756 V 75.283906 m 0,-16.250758 V 42.78239 m 0,-16.250758 v -8.12538"
+     style="fill:none;stroke:#bebebe;stroke-width:4.50024;stroke-linecap:square;paint-order:markers stroke fill" />
+  <g
+     id="g2"
+     transform="matrix(1.3070566,0,0,1.3070566,-18.476698,-18.595479)">
+    <g
+       id="g1"
+       transform="matrix(0.98779993,0,0,0.98779993,1.0473,1.0556021)">
+      <path
+         style="fill:none;stroke:#bebebe;stroke-width:6.25233;stroke-linecap:round;stroke-dasharray:none;paint-order:markers stroke fill"
+         d="M 47.002871,47.514906 C 58.907776,59.475965 70.81268,71.437022 82.717584,83.398081"
+         id="path1" />
+    </g>
+    <path
+       style="fill:none;stroke:#bebebe;stroke-width:6.5;stroke-linecap:round;stroke-dasharray:none;paint-order:markers stroke fill"
+       d="M 43.694779,47.293173 C 56.774654,59.059349 69.854529,70.825524 82.934404,82.5917"
+       id="path2"
+       transform="matrix(-0.08712814,1.0039622,-0.89494747,-0.09774133,128.58763,8.4099499)" />
+  </g>
 </svg>

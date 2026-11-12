@@ -31,12 +31,16 @@
      inkscape:current-layer="svg1" />
   <defs
      id="defs1" />
-  <path
-     style="fill:#bebebe;stroke-width:1.05111"
-     d="m 75.191338,52.067029 v 4.20442 H 119.33775 V 119.33775 H 56.271449 V 75.191338 h -4.20442 V 123.54217 H 123.54217 V 52.067029 Z"
-     id="path1" />
-  <path
-     id="rect1"
-     style="fill:#bebebe;stroke-width:1.05111"
-     d="M 3.7161981,3.7161981 H 75.191338 V 75.191338 H 3.7161981 Z" />
+  <g
+     id="g1"
+     transform="matrix(0.90489809,0,0,0.90489809,6.7408619,7.8178622)">
+    <path
+       style="fill:#bebebe;stroke-width:1.05111"
+       d="m 63.539397,39.558328 v 4.20442 H 107.68581 V 106.82905 H 44.619508 V 62.682637 h -4.20442 V 111.03347 H 111.89023 V 39.558328 Z"
+       id="path1" />
+    <path
+       id="rect1"
+       style="fill:#bebebe;stroke-width:1.05111"
+       d="m 15.025435,15.539492 h 71.47514 v 71.47514 h -71.47514 z" />
+  </g>
 </svg>
