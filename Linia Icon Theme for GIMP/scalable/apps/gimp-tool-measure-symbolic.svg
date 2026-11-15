@@ -22,7 +22,7 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
      inkscape:zoom="5.8359375"
-     inkscape:cx="63.914324"
+     inkscape:cx="63.828648"
      inkscape:cy="64"
      inkscape:window-width="1920"
      inkscape:window-height="992"
@@ -92,12 +92,13 @@
        id="clipath_lpe_path-effect44" /><clipPath
        clipPathUnits="userSpaceOnUse"
        id="clipath_lpe_path-effect48" /></defs><g
-     id="layer1"
-     transform="matrix(0.67837583,0,0,0.67837583,5.7725144,6.5144542)"><path
-       style="fill:#bebebe"
-       d="M 22.742187,0.9296875 1.3144531,22.826172 10.585938,32.095703 32.326172,10.433594 Z m 0.0098,1.484375 8.091797,8.0214845 -20.257812,20.185547 -7.8007817,-7.802735 z"
+     id="g2"
+     transform="matrix(1.1508529,0,0,1.1508529,-2.8417814,-3.4554847)"><path
+       style="fill:#bebebe;stroke-width:0.678376"
+       d="M 21.200264,7.1451317 6.6642076,21.999178 12.953759,28.287403 27.701808,13.592352 Z m 0.0066,1.0069642 5.48928,5.4415811 -13.74241,13.693387 -5.2918618,-5.293187 z"
        id="path52" /><g
-       id="g1"><path
+       id="g1"
+       transform="matrix(0.67837583,0,0,0.67837583,5.7725144,6.5144542)"><path
          style="fill:#bebebe"
          d="m 6.1054687,18.609375 -0.7148437,0.761719 0.3808594,0.357422 3.5507812,3.324218 0.3808594,0.357422 0.714844,-0.763672 -0.38086,-0.357422 -3.5507809,-3.322265 z"
          id="path53" /><path

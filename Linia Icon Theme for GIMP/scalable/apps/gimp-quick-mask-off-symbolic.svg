@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   sodipodi:docname="gimp-quick-mask-off-symbolic.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Drop Shadow"
+       id="filter64"
+       x="-0.079449481"
+       y="-0.075531874"
+       width="1.2280857"
+       height="1.216839">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.443137"
+         flood-color="rgb(81,81,81)"
+         id="feFlood63" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="2.600000"
+         id="feGaussianBlur63" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="6.000000"
+         dy="6.000000"
+         id="feOffset63" />
+      <feComposite
+         result="comp1"
+         operator="out"
+         in="flood"
+         in2="offset"
+         id="feComposite63" />
+      <feComposite
+         result="comp2"
+         operator="atop"
+         in="comp1"
+         in2="SourceGraphic"
+         id="feComposite64" />
+    </filter>
+    <filter
+       style="color-interpolation-filters:sRGB;"
+       inkscape:label="Drop Shadow"
+       id="filter66"
+       x="-0.10259816"
+       y="-0.097027747"
+       width="1.2945416"
+       height="1.2785499">
+      <feFlood
+         result="flood"
+         in="SourceGraphic"
+         flood-opacity="0.443137"
+         flood-color="rgb(81,81,81)"
+         id="feFlood65" />
+      <feGaussianBlur
+         result="blur"
+         in="SourceGraphic"
+         stdDeviation="2.600000"
+         id="feGaussianBlur65" />
+      <feOffset
+         result="offset"
+         in="blur"
+         dx="6.000000"
+         dy="6.000000"
+         id="feOffset65" />
+      <feComposite
+         result="comp1"
+         operator="out"
+         in="flood"
+         in2="offset"
+         id="feComposite65" />
+      <feComposite
+         result="comp2"
+         operator="atop"
+         in="comp1"
+         in2="SourceGraphic"
+         id="feComposite66" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="3.1125"
+     inkscape:cx="7.5502008"
+     inkscape:cy="66.345382"
+     inkscape:window-width="1920"
+     inkscape:window-height="992"
+     inkscape:window-x="0"
+     inkscape:window-y="20"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     id="path4"
+     style="fill:#bebebe;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:fill markers stroke"
+     d="m 17.153319,3.5585974 c -6.167282,0 -11.1308598,4.9655289 -11.1308598,11.1328126 v 98.61718 c 0,6.16728 4.9635778,11.13281 11.1308598,11.13281 h 93.691411 c 6.16729,0 11.13281,-4.96553 11.13281,-11.13281 V 14.69141 c 0,-6.1672837 -4.96552,-11.1328126 -11.13281,-11.1328126 z m 1.966797,6.4570316 H 108.2373 c 3.64707,0 6.58399,2.936916 6.58399,6.583984 v 94.421867 c 0,3.64707 -2.93692,6.58399 -6.58399,6.58399 H 19.120116 c -3.647069,0 -6.583985,-2.93692 -6.583985,-6.58399 V 16.599613 c 0,-3.647068 2.936916,-6.583984 6.583985,-6.583984 z" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1" />
+  <path
+     id="path5"
+     style="fill:#bebebe;fill-opacity:1;stroke:none;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:fill markers stroke"
+     d="m 28.893985,18.706363 c -4.621644,0 -8.341255,3.721073 -8.341255,8.342719 v 73.901848 c 0,4.62164 3.719611,8.34271 8.341255,8.34271 h 70.210564 c 4.621651,0 8.342721,-3.72107 8.342721,-8.34271 V 27.049082 c 0,-4.621646 -3.72107,-8.342719 -8.342721,-8.342719 z m 1.47388,4.838776 h 66.782729 c 2.733044,0 4.933916,2.200871 4.933916,4.933914 V 99.23701 c 0,2.73305 -2.200872,4.93392 -4.933916,4.93392 H 30.367865 c -2.733044,0 -4.933912,-2.20087 -4.933912,-4.93392 V 28.479053 c 0,-2.733043 2.200868,-4.933914 4.933912,-4.933914 z" />
+</svg>

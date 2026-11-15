@@ -21,7 +21,7 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
      inkscape:zoom="5.8359375"
-     inkscape:cx="63.914324"
+     inkscape:cx="63.828648"
      inkscape:cy="64"
      inkscape:window-width="1920"
      inkscape:window-height="992"
@@ -31,16 +31,12 @@
      inkscape:current-layer="svg1" />
   <defs
      id="defs1" />
-  <g
-     id="g1"
-     transform="matrix(0.90489809,0,0,0.90489809,6.7408619,7.8178622)">
-    <path
-       style="fill:#bebebe;stroke-width:1.05111"
-       d="m 63.539397,39.558328 v 4.20442 H 107.68581 V 106.82905 H 44.619508 V 62.682637 h -4.20442 V 111.03347 H 111.89023 V 39.558328 Z"
-       id="path1" />
-    <path
-       id="rect1"
-       style="fill:#bebebe;stroke-width:1.05111"
-       d="m 15.025435,15.539492 h 71.47514 v 71.47514 h -71.47514 z" />
-  </g>
+  <path
+     id="rect1"
+     style="fill:#bebebe;stroke-width:0.951147;opacity:0.87978638"
+     d="M 20.337349,21.879519 H 85.015067 V 86.557236 H 20.337349 Z" />
+  <path
+     id="path1"
+     style="opacity:0.40953181;fill:#bebebe;stroke-width:0.951147"
+     d="M 46.211512,48.610443 H 110.88923 V 113.28816 H 46.211512 Z" />
 </svg>

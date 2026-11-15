@@ -1,4 +1,84 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <path style="fill:#bebebe;fill-rule:evenodd" d="M19.00 81.87L19.00 109.75 L47.38 109.75L75.75 109.75 L75.75 106.62L75.75 103.50 L50.63 103.50L25.50 103.50 L25.44 78.81L25.38 54.12 L22.19 54.06L19.00 53.99 L19.00 81.87ZM58.62 64.75C54.36 69.28 50.81 72.98 50.72 72.99C50.64 73.00 48.12 70.67 45.13 67.81C42.15 64.96 39.60 62.59 39.47 62.54C39.34 62.49 39.27 68.07 39.31 76.29L39.38 90.12 L53.75 90.18L68.12 90.23 L62.38 84.61L56.64 79.00 L59.01 76.56C60.32 75.22 63.90 71.57 66.97 68.44C70.04 65.32 72.51 62.68 72.46 62.57C72.41 62.46 71.02 61.06 69.37 59.45L66.36 56.53 L58.62 64.75Z"/>
-</svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   sodipodi:docname="gimp-gravity-south-west-symbolic.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   xml:space="preserve"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1"><clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipath_lpe_path-effect34-5"><path
+         id="path6"
+         style="display:block;opacity:0.628961;fill:#77afec;fill-opacity:0.68495;stroke-width:2.253;stroke-linecap:square;stroke-dashoffset:87.7962;paint-order:fill markers stroke"
+         d="m 82.868405,21.836273 h 45.073085 c 2.25249,0 4.06587,1.813376 4.06587,4.065864 v 9.86024 c 0,2.252489 -1.81338,4.065864 -4.06587,4.065864 H 82.868405 c -2.252489,0 -4.065865,-1.813375 -4.065865,-4.065864 v -9.86024 c 0,-2.252488 1.813376,-4.065864 4.065865,-4.065864 z" /></clipPath><inkscape:path-effect
+       effect="powerclip"
+       message=""
+       id="path-effect34-5"
+       is_visible="true"
+       lpeversion="1"
+       inverse="true"
+       flatten="false"
+       hide_clip="false" /><inkscape:path-effect
+       effect="bspline"
+       id="path-effect39-3"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" /></defs><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#7e7e7e"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     showgrid="false"
+     inkscape:zoom="5.5021748"
+     inkscape:cx="87.510851"
+     inkscape:cy="86.965612"
+     inkscape:window-width="1920"
+     inkscape:window-height="992"
+     inkscape:window-x="0"
+     inkscape:window-y="20"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1"><inkscape:grid
+       id="grid2"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" /></sodipodi:namedview><g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g1"><g
+       id="g2"
+       transform="matrix(0,1,1,0,-0.50559549,1.0508432)"><path
+         id="path4"
+         style="fill:#bebebe;fill-opacity:1;stroke:none;stroke-width:4;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none;stroke-dashoffset:3.85;stroke-opacity:0.854902;paint-order:stroke markers fill"
+         d="m 85.116352,44.070542 -35.069245,-0.0289 13.642527,14.265876 -20.899215,19.74242 7.661503,7.851216 20.573403,-20.0763 14.115502,14.342494 z"
+         sodipodi:nodetypes="cccccccc" /><path
+         id="rect2"
+         style="color:#000000;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:medium;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-variant-east-asian:normal;font-feature-settings:normal;font-variation-settings:normal;text-indent:0;text-align:start;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;letter-spacing:normal;word-spacing:normal;text-transform:none;writing-mode:lr-tb;direction:ltr;text-orientation:mixed;dominant-baseline:auto;baseline-shift:baseline;text-anchor:start;white-space:normal;shape-padding:0;shape-margin:0;inline-size:0;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;fill:#bebebe;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:fill markers stroke;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate;stop-color:#000000"
+         d="M 40.080066,15.023023 H 112.7871 v 12.474609 h -0.12696 v 60.46875 H 100.18358 V 27.497632 H 40.080066 Z" /></g></g></svg>
