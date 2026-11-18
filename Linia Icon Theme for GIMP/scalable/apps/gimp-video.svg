@@ -4,9 +4,9 @@
 <svg
    version="1.1"
    id="svg1"
-   width="341.33334"
-   height="341.33334"
-   viewBox="0 0 341.33334 341.33334"
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
    sodipodi:docname="gimp-video.svg"
    inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
@@ -161,9 +161,9 @@
        xlink:href="#linearGradient55"
        id="linearGradient56"
        x1="136.49554"
-       y1="293.8117"
+       y1="293.81171"
        x2="329.58212"
-       y2="293.8117"
+       y2="293.81171"
        gradientUnits="userSpaceOnUse" />
     <linearGradient
        inkscape:collect="always"
@@ -186,9 +186,9 @@
      inkscape:deskcolor="#505050"
      showguides="true"
      showgrid="false"
-     inkscape:zoom="0.77374329"
-     inkscape:cx="225.527"
-     inkscape:cy="325.04321"
+     inkscape:zoom="4.376953"
+     inkscape:cx="56.546186"
+     inkscape:cy="64.314147"
      inkscape:window-width="1920"
      inkscape:window-height="992"
      inkscape:window-x="0"
@@ -216,7 +216,7 @@
      id="g1">
     <g
        id="g77"
-       transform="matrix(0.88079957,0,0,0.88079957,18.350027,21.707251)">
+       transform="matrix(0.35558445,0,0,0.35558445,1.4246479,3.500619)">
       <g
          id="g55"
          transform="matrix(1.2240768,0,0,1.2240768,-438.1924,-92.956127)">
