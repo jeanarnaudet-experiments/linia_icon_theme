@@ -15,6 +15,30 @@
      id="defs1">
     <inkscape:path-effect
        effect="bspline"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect9"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
        id="path-effect6"
        is_visible="true"
        lpeversion="1.3"
@@ -60,8 +84,8 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
      inkscape:zoom="5.8359375"
-     inkscape:cx="64"
-     inkscape:cy="64"
+     inkscape:cx="36.069612"
+     inkscape:cy="72.396252"
      inkscape:window-width="1920"
      inkscape:window-height="992"
      inkscape:window-x="0"
@@ -69,7 +93,19 @@
      inkscape:window-maximized="1"
      inkscape:current-layer="svg1" />
   <path
-     id="path1"
-     style="fill:#bebebe;fill-rule:evenodd"
-     d="M 65.0625 15.333984 C 62.20875 15.271484 59.350234 15.361953 57.490234 15.626953 C 36.350234 18.626953 19.860937 34.397187 15.960938 55.367188 C 15.200938 59.407187 15.051797 65.696328 15.591797 69.986328 C 17.661797 86.246328 27.381172 100.05703 41.951172 107.45703 C 49.541172 111.30703 56.840469 112.92625 65.480469 112.65625 C 73.240469 112.41625 79.261562 110.89727 86.101562 107.44727 C 90.701562 105.12727 94.191172 102.60602 97.951172 98.916016 C 107.56117 89.476016 112.73047 77.246328 112.73047 63.986328 C 112.73047 56.156328 111.00117 48.957031 107.45117 41.957031 C 100.48117 28.227031 87.861328 18.807031 72.611328 15.957031 C 70.766328 15.612031 67.91625 15.396484 65.0625 15.333984 z M 82.021484 43.613281 A 4 4 0 0 1 84.226562 44.730469 A 4 4 0 0 1 84.236328 50.388672 L 69.314453 65.361328 L 84.287109 80.283203 A 4 4 0 0 1 84.296875 85.939453 A 4 4 0 0 1 78.640625 85.949219 L 63.667969 71.027344 L 48.916016 85.828125 A 4 4 0 0 1 43.257812 85.837891 A 4 4 0 0 1 43.248047 80.181641 L 58 65.378906 L 43.199219 50.628906 A 4 4 0 0 1 43.189453 44.972656 A 4 4 0 0 1 48.847656 44.962891 L 63.646484 59.712891 L 78.568359 44.740234 A 4 4 0 0 1 82.021484 43.613281 z " />
+     style="opacity:1;fill:#bebebe;fill-opacity:1;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 64.694798,15.046968 C 58.353854,14.950608 51.891258,16.095577 45.649877,18.628999 20.684352,28.762686 8.606855,57.289392 18.68308,82.312593 28.759306,107.33579 57.220986,119.4837 82.216284,109.42392 107.21158,99.364143 119.37299,70.873297 109.37058,45.820405 a 2,2 0 0 0 -0.0781,-0.0332 2,2 0 0 0 -0.0293,-0.234375 C 101.6507,26.80786 83.717633,15.336043 64.694798,15.046968 Z m -0.04102,3.986328 C 82.119584,19.285993 98.5523,29.810478 105.55613,47.056733 a 2,2 0 0 0 0.10156,0.04297 2,2 0 0 0 -0.002,0.203125 c 9.2027,23.049889 -1.94451,49.157808 -24.933602,58.410152 -22.989093,9.25235 -49.057513,-1.87198 -58.328126,-24.894527 -9.270611,-23.02255 1.798035,-49.162089 24.759766,-58.482422 5.740433,-2.330083 11.678065,-3.386967 17.5,-3.302734 z"
+     id="path2" />
+  <g
+     id="g3"
+     transform="translate(-0.9249515,-1.348217)">
+    <path
+       style="fill:none;stroke:#bebebe;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       d="M 88.175337,42.414728 42.223593,88.498257"
+       id="path1" />
+    <path
+       style="fill:none;stroke:#bebebe;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+       d="M 88.503343,88.44947 41.34656,42.198177"
+       id="path3" />
+  </g>
 </svg>
