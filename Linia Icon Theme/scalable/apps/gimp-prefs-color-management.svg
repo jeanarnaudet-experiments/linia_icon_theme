@@ -1,0 +1,669 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient190">
+      <stop
+         style="stop-color:#fd1406;stop-opacity:0.49803922;"
+         offset="0"
+         id="stop193" />
+      <stop
+         style="stop-color:#fd1406;stop-opacity:0.24705882;"
+         offset="0.18277678"
+         id="stop194" />
+      <stop
+         style="stop-color:#fe011a;stop-opacity:1;"
+         offset="1"
+         id="stop192" />
+    </linearGradient>
+    <pattern
+       xlink:href="#Grid1"
+       preserveAspectRatio="xMidYMid"
+       id="pattern9"
+       patternTransform="matrix(0.4,0,0,0.4,-4.153791e-6,4.4206968e-7)"
+       x="2"
+       y="-8" />
+    <pattern
+       patternUnits="userSpaceOnUse"
+       width="20"
+       height="20"
+       preserveAspectRatio="xMidYMid"
+       id="Grid1"
+       x="0"
+       y="0"
+       style="fill:#5d5d5d">
+      <g
+         id="g63950-5">
+        <rect
+           style="fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+           id="rect62492-2"
+           width="1"
+           height="20"
+           x="9.5"
+           y="0" />
+        <rect
+           style="fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none"
+           id="rect63583-4"
+           width="1"
+           height="20"
+           x="-10.5"
+           y="0"
+           transform="rotate(-90)" />
+      </g>
+    </pattern>
+    <meshgradient
+       id="meshgradient38621"
+       gradientUnits="userSpaceOnUse"
+       x="-46.236916"
+       y="38.453541"
+       gradientTransform="matrix(0.7781155,0,0,0.7781155,139.88491,19.213276)">
+      <meshrow
+         id="meshrow44920">
+        <meshpatch
+           id="meshpatch44920">
+          <stop
+             path="c 3.53883,8.84707  4.65032,18.2862  3.46334,27.4196"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop44920" />
+          <stop
+             path="l -24.8675,-3.23138"
+             style="stop-color:#ef9700;stop-opacity:1"
+             id="stop44921" />
+          <stop
+             path="c 0.643931,-4.95484  0.0409528,-10.0755  -1.87885,-14.875"
+             style="stop-color:#ff9500;stop-opacity:1"
+             id="stop44922" />
+          <stop
+             path="l 23.283,-9.31322"
+             style="stop-color:#fd8a91;stop-opacity:1"
+             id="stop44923" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44923">
+          <stop
+             path="c -1.24999,9.61829  -5.04896,18.8976  -11.2464,26.7895"
+             id="stop44924" />
+          <stop
+             path="l -19.7222,-15.4877"
+             style="stop-color:#ff000f;stop-opacity:1"
+             id="stop44925" />
+          <stop
+             path="c 3.36208,-4.28134  5.42301,-9.31531  6.1011,-14.5332"
+             style="stop-color:#ff000f;stop-opacity:1"
+             id="stop44926" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44926">
+          <stop
+             path="c -5.75669,7.33069  -13.167,12.9348  -21.4433,16.4958"
+             id="stop44927" />
+          <stop
+             path="l -9.91184,-23.0346"
+             style="stop-color:#ff0007;stop-opacity:1"
+             id="stop44928" />
+          <stop
+             path="c 4.48984,-1.93183  8.50992,-4.972  11.6329,-8.94888"
+             style="stop-color:#fe414c;stop-opacity:1"
+             id="stop44929" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44929">
+          <stop
+             path="c -9.09433,3.913  -19.2343,5.35909  -29.3746,3.91844"
+             id="stop44930" />
+          <stop
+             path="l 3.52715,-24.8273"
+             style="stop-color:#ff00b5;stop-opacity:1"
+             id="stop44931" />
+          <stop
+             path="c 5.50113,0.781552  11.002,-0.00293805  15.9357,-2.12572"
+             style="stop-color:#ff00b1;stop-opacity:1"
+             id="stop44932" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44932">
+          <stop
+             path="c -9.86457,-1.40144  -18.9678,-5.42649  -26.4934,-11.436"
+             id="stop44933" />
+          <stop
+             path="l 15.648,-19.5952"
+             style="stop-color:#e9005d;stop-opacity:1"
+             id="stop44934" />
+          <stop
+             path="c 4.08259,3.26012  9.02107,5.44368  14.3726,6.2039"
+             style="stop-color:#f545a5;stop-opacity:1"
+             id="stop44935" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44935">
+          <stop
+             path="c -7.25052,-5.78985  -13.0366,-13.4217  -16.628,-22.324"
+             id="stop44936" />
+          <stop
+             path="l 23.2554,-9.38189"
+             style="stop-color:#007fe9;stop-opacity:1"
+             id="stop44937" />
+          <stop
+             path="c 1.94833,4.82945  5.08724,8.96971  9.0206,12.1107"
+             style="stop-color:#0485df;stop-opacity:1"
+             id="stop44938" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44938">
+          <stop
+             path="c -3.65336,-9.05577  -4.75932,-18.7408  -3.45374,-28.0885"
+             id="stop44939" />
+          <stop
+             path="l 24.8355,3.46874"
+             style="stop-color:#7f74f4;stop-opacity:1"
+             id="stop44940" />
+          <stop
+             path="c -0.708274,5.0711  -0.108297,10.3252  1.87364,15.2379"
+             style="stop-color:#0082ff;stop-opacity:1"
+             id="stop44941" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44941">
+          <stop
+             path="c 1.31002,-9.37949  5.04799,-18.4194  11.0767,-26.1433"
+             id="stop44942" />
+          <stop
+             path="l 19.7679,15.4294"
+             style="stop-color:#00b0ff;stop-opacity:1"
+             id="stop44943" />
+          <stop
+             path="c -3.27054,4.19017  -5.29838,9.09428  -6.0091,14.1826"
+             style="stop-color:#0089ff;stop-opacity:1"
+             id="stop44944" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44944">
+          <stop
+             path="c 6.37691,-8.17006  14.8047,-14.2114  24.2016,-17.6858"
+             id="stop44945" />
+          <stop
+             path="l 8.69558,23.5207"
+             style="stop-color:#00ae7f;stop-opacity:1"
+             id="stop44946" />
+          <stop
+             path="c -5.09781,1.88485  -9.66983,5.16226  -13.1293,9.5945"
+             style="stop-color:#12ba79;stop-opacity:1"
+             id="stop44947" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44947">
+          <stop
+             path="c 8.3405,-3.0838  17.4445,-4.1454  26.5558,-2.8784"
+             id="stop44948" />
+          <stop
+             path="l -3.45382,24.8376"
+             style="stop-color:#01ae0f;stop-opacity:1"
+             id="stop44949" />
+          <stop
+             path="c -4.94281,-0.687349  -9.88171,-0.111435  -14.4064,1.5615"
+             style="stop-color:#22e603;stop-opacity:1"
+             id="stop44950" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44950">
+          <stop
+             path="c 9.9938,1.3897  19.2149,5.47228  26.8133,11.5864"
+             id="stop44951" />
+          <stop
+             path="l -15.7996,19.5367"
+             style="stop-color:#829b07;stop-opacity:1"
+             id="stop44952" />
+          <stop
+             path="c -4.09594,-3.31691  -9.07212,-5.53168  -14.4675,-6.2855"
+             style="stop-color:#93bb01;stop-opacity:1"
+             id="stop44953" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44953">
+          <stop
+             path="c 7.13391,5.74035  12.8376,13.2715  16.4077,22.0461"
+             id="stop44954" />
+          <stop
+             path="l -23.38,9.45057"
+             style="stop-color:#ffa800;stop-opacity:1"
+             id="stop44955" />
+          <stop
+             path="c -1.91217,-4.76019  -4.98179,-8.84579  -8.8273,-11.96"
+             style="stop-color:#ff9300;stop-opacity:1"
+             id="stop44956" />
+        </meshpatch>
+      </meshrow>
+      <meshrow
+         id="meshrow44956">
+        <meshpatch
+           id="meshpatch44956">
+          <stop
+             path="l -13.7218,-1.78304"
+             id="stop44957" />
+          <stop
+             path="c 0.344278,-2.64911  0.0218944,-5.38687  -1.00454,-7.95291"
+             style="stop-color:#ff9a00;stop-opacity:1"
+             id="stop44958" />
+          <stop
+             path="l 12.8475,-5.13905"
+             style="stop-color:#fc4a54;stop-opacity:1"
+             id="stop44959" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44959">
+          <stop
+             path="l -10.8827,-8.54604"
+             id="stop44960" />
+          <stop
+             path="c 1.79754,-2.28902  2.89942,-4.98045  3.262,-7.77018"
+             style="stop-color:#ff767e;stop-opacity:1"
+             id="stop44961" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44961">
+          <stop
+             path="l -5.46936,-12.7104"
+             id="stop44962" />
+          <stop
+             path="c 2.4005,-1.03285  4.54984,-2.65829  6.21955,-4.78454"
+             style="stop-color:#fd6169;stop-opacity:1"
+             id="stop44963" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44963">
+          <stop
+             path="l 1.94628,-13.6996"
+             id="stop44964" />
+          <stop
+             path="c 2.94119,0.417866  5.88224,-0.00155347  8.52002,-1.1365"
+             style="stop-color:#fc4a54;stop-opacity:1"
+             id="stop44965" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44965">
+          <stop
+             path="l 8.63456,-10.8126"
+             id="stop44966" />
+          <stop
+             path="c 2.18275,1.74302  4.82311,2.91046  7.68427,3.3169"
+             style="stop-color:#f86198;stop-opacity:1"
+             id="stop44967" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44967">
+          <stop
+             path="l 12.8323,-5.17691"
+             id="stop44968" />
+          <stop
+             path="c 1.04168,2.58206  2.71989,4.79565  4.82286,6.475"
+             style="stop-color:#0093e7;stop-opacity:1"
+             id="stop44969" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44969">
+          <stop
+             path="l 13.7042,1.91401"
+             id="stop44970" />
+          <stop
+             path="c -0.378681,2.71127  -0.0579038,5.52037  1.00174,8.14695"
+             style="stop-color:#00acff;stop-opacity:1"
+             id="stop44971" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44971">
+          <stop
+             path="l 10.9079,8.51388"
+             id="stop44972" />
+          <stop
+             path="c -1.7486,2.24028  -2.83279,4.86227  -3.2128,7.58277"
+             style="stop-color:#009aff;stop-opacity:1"
+             id="stop44973" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44973">
+          <stop
+             path="l 4.7982,12.9787"
+             id="stop44974" />
+          <stop
+             path="c -2.72554,1.00774  -5.16997,2.76001  -7.01958,5.12968"
+             style="stop-color:#7fa282;stop-opacity:1"
+             id="stop44975" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44975">
+          <stop
+             path="l -1.90581,13.7053"
+             id="stop44976" />
+          <stop
+             path="c -2.64268,-0.367492  -5.28327,-0.0595791  -7.70239,0.8349"
+             style="stop-color:#88f178;stop-opacity:1"
+             id="stop44977" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44977">
+          <stop
+             path="l -8.71825,10.7803"
+             id="stop44978" />
+          <stop
+             path="c -2.16324,-1.77339  -4.7971,-2.95752  -7.65508,-3.3605"
+             style="stop-color:#c49d3d;stop-opacity:1"
+             id="stop44979" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44979">
+          <stop
+             path="l -12.9011,5.21479"
+             id="stop44980" />
+          <stop
+             path="c -0.997322,-2.54504  -2.61347,-4.72941  -4.64445,-6.39446"
+             style="stop-color:#e9a107;stop-opacity:1"
+             id="stop44981" />
+        </meshpatch>
+      </meshrow>
+      <meshrow
+         id="meshrow44981">
+        <meshpatch
+           id="meshpatch44981">
+          <stop
+             path="l -11.9701,-1.55542"
+             id="stop44982" />
+          <stop
+             path="c 0.0828793,-0.637727  0.00527088,-1.2968  -0.241826,-1.91453"
+             style="stop-color:#fd757d;stop-opacity:1"
+             id="stop44983" />
+          <stop
+             path="l 11.2074,-4.48296"
+             style="stop-color:#fc1220;stop-opacity:1"
+             id="stop44984" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44984">
+          <stop
+             path="l -9.49343,-7.45507"
+             id="stop44985" />
+          <stop
+             path="c 0.432727,-0.551039  0.697986,-1.19895  0.78533,-1.87053"
+             style="stop-color:#ffdedf;stop-opacity:1"
+             id="stop44986" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44986">
+          <stop
+             path="l -4.77114,-11.0879"
+             id="stop44987" />
+          <stop
+             path="c 0.577882,-0.248629  1.0953,-0.639912  1.49726,-1.15176"
+             style="stop-color:#fd7c83;stop-opacity:1"
+             id="stop44988" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44988">
+          <stop
+             path="l 1.69782,-11.9508"
+             id="stop44989" />
+          <stop
+             path="c 0.708046,0.100607  1.41606,-0.000347594  2.05106,-0.273552"
+             style="stop-color:#fc1220;stop-opacity:1"
+             id="stop44990" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44990">
+          <stop
+             path="l 7.53224,-9.43231"
+             id="stop44991" />
+          <stop
+             path="c 0.525455,0.419587  1.16107,0.700611  1.84985,0.79841"
+             style="stop-color:#fc798c;stop-opacity:1"
+             id="stop44992" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44992">
+          <stop
+             path="l 11.1941,-4.51604"
+             id="stop44993" />
+          <stop
+             path="c 0.250761,0.621575  0.654756,1.15444  1.161,1.55873"
+             style="stop-color:#fcdef6;stop-opacity:1"
+             id="stop44994" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44994">
+          <stop
+             path="l 11.9547,1.66969"
+             id="stop44995" />
+          <stop
+             path="c -0.0911646,0.652693  -0.0139481,1.32894  0.24114,1.96122"
+             style="stop-color:#eb7892;stop-opacity:1"
+             id="stop44996" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44996">
+          <stop
+             path="l 9.51537,7.42702"
+             id="stop44997" />
+          <stop
+             path="c -0.420948,0.539308  -0.681949,1.17051  -0.77347,1.82544"
+             style="stop-color:#db122e;stop-opacity:1"
+             id="stop44998" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch44998">
+          <stop
+             path="l 4.18565,11.3218"
+             id="stop44999" />
+          <stop
+             path="c -0.656132,0.2426  -1.24459,0.664436  -1.68986,1.2349"
+             style="stop-color:#de8d8b;stop-opacity:1"
+             id="stop45000" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45000">
+          <stop
+             path="l -1.66251,11.9557"
+             id="stop45001" />
+          <stop
+             path="c -0.636184,-0.0884672  -1.27186,-0.0143426  -1.85423,0.201"
+             style="stop-color:#e2fbde;stop-opacity:1"
+             id="stop45002" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45002">
+          <stop
+             path="l -7.60523,9.40413"
+             id="stop45003" />
+          <stop
+             path="c -0.477274,-0.426911  -1.06784,-0.711972  -1.71236,-0.80893"
+             style="stop-color:#ef8372;stop-opacity:1"
+             id="stop45004" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45004">
+          <stop
+             path="l -11.2541,4.54908"
+             id="stop45005" />
+          <stop
+             path="c -0.19926,-0.612672  -0.547493,-1.13852  -0.99558,-1.53941"
+             style="stop-color:#e39e0a;stop-opacity:1"
+             id="stop45006" />
+        </meshpatch>
+      </meshrow>
+      <meshrow
+         id="meshrow45006">
+        <meshpatch
+           id="meshpatch45006">
+          <stop
+             path="l -3.79523,-0.493155"
+             id="stop45007" />
+          <stop
+             path="l 1.42109e-14,-7.10543e-15"
+             style="stop-color:#fd7c84;stop-opacity:1"
+             id="stop45008" />
+          <stop
+             path="l 3.5534,-1.42137"
+             style="stop-color:#fc0110;stop-opacity:1"
+             id="stop45009" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45009">
+          <stop
+             path="l -3.00997,-2.36369"
+             id="stop45010" />
+          <stop
+             path="l 7e-05,5e-06"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop45011" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45011">
+          <stop
+             path="l -1.51273,-3.5155"
+             id="stop45012" />
+          <stop
+             path="l 1.95345e-05,5.24097e-05"
+             style="stop-color:#fd858d;stop-opacity:1"
+             id="stop45013" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45013">
+          <stop
+             path="l 0.538309,-3.78911"
+             id="stop45014" />
+          <stop
+             path="l 2.14655e-05,5.75903e-05"
+             style="stop-color:#fc0110;stop-opacity:1"
+             id="stop45015" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45015">
+          <stop
+             path="l 2.38817,-2.9906"
+             id="stop45016" />
+          <stop
+             path="l -1.1e-05,-0.0001"
+             style="stop-color:#fd8289;stop-opacity:1"
+             id="stop45017" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45017">
+          <stop
+             path="l 3.54919,-1.43185"
+             id="stop45018" />
+          <stop
+             path="l -2e-05,-2e-05"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop45019" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45019">
+          <stop
+             path="l 3.79034,0.529387"
+             id="stop45020" />
+          <stop
+             path="l -1e-05,-1.7e-05"
+             style="stop-color:#fd8087;stop-opacity:1"
+             id="stop45021" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45021">
+          <stop
+             path="l 3.01693,2.3548"
+             id="stop45022" />
+          <stop
+             path="l -6e-05,2.7e-05"
+             style="stop-color:#fc0110;stop-opacity:1"
+             id="stop45023" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45023">
+          <stop
+             path="l 1.32709,3.5897"
+             id="stop45024" />
+          <stop
+             path="l -2e-05,0"
+             style="stop-color:#fd878e;stop-opacity:1"
+             id="stop45025" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45025">
+          <stop
+             path="l -0.527115,3.79067"
+             id="stop45026" />
+          <stop
+             path="l -2.5e-05,3e-05"
+             style="stop-color:#ffffff;stop-opacity:1"
+             id="stop45027" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45027">
+          <stop
+             path="l -2.4113,2.98166"
+             id="stop45028" />
+          <stop
+             path="l 0.171825,8e-05"
+             style="stop-color:#fd7b83;stop-opacity:1"
+             id="stop45029" />
+        </meshpatch>
+        <meshpatch
+           id="meshpatch45029">
+          <stop
+             path="l -3.56821,1.44233"
+             id="stop45030" />
+          <stop
+             path="l 0.16133,-8e-05"
+             style="stop-color:#fc0110;stop-opacity:1"
+             id="stop45031" />
+        </meshpatch>
+      </meshrow>
+    </meshgradient>
+  </defs>
+  <g
+     id="g1">
+    <rect
+       style="fill:#bebebe;stroke:#000000;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect1"
+       width="110.26506"
+       height="114.97724"
+       x="8.953146"
+       y="7.0682731"
+       rx="15.073307"
+       ry="0" />
+    <rect
+       style="fill:#464646;fill-opacity:1;stroke:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect9"
+       width="105.07449"
+       height="109.59157"
+       x="11.522883"
+       y="9.8955812"
+       rx="15.073307"
+       ry="0" />
+    <rect
+       style="fill:url(#pattern9);fill-opacity:1;stroke:#626462;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect2"
+       width="103.5306"
+       height="107.96899"
+       x="12.487276"
+       y="11.013604"
+       rx="15.073306"
+       ry="0" />
+    <path
+       style="fill:url(#meshgradient38621);fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="path38621"
+       d="M 103.90725,49.134571 A 42.649803,42.649803 0 0 1 80.206105,104.55023 42.649803,42.649803 0 0 1 24.755512,80.930932 42.649803,42.649803 0 0 1 48.2929,25.445522 a 42.649803,42.649803 0 0 1 55.52011,23.45543" />
+  </g>
+  <script
+     id="mesh_polyfill"
+     type="text/javascript">
+!function(){const t=&quot;http://www.w3.org/2000/svg&quot;,e=&quot;http://www.w3.org/1999/xlink&quot;,s=&quot;http://www.w3.org/1999/xhtml&quot;,r=2;if(document.createElementNS(t,&quot;meshgradient&quot;).x)return;const n=(t,e,s,r)=&gt;{let n=new x(.5*(e.x+s.x),.5*(e.y+s.y)),o=new x(.5*(t.x+e.x),.5*(t.y+e.y)),i=new x(.5*(s.x+r.x),.5*(s.y+r.y)),a=new x(.5*(n.x+o.x),.5*(n.y+o.y)),h=new x(.5*(n.x+i.x),.5*(n.y+i.y)),l=new x(.5*(a.x+h.x),.5*(a.y+h.y));return[[t,o,a,l],[l,h,i,r]]},o=t=&gt;{let e=t[0].distSquared(t[1]),s=t[2].distSquared(t[3]),r=.25*t[0].distSquared(t[2]),n=.25*t[1].distSquared(t[3]),o=e&gt;s?e:s,i=r&gt;n?r:n;return 18*(o&gt;i?o:i)},i=(t,e)=&gt;Math.sqrt(t.distSquared(e)),a=(t,e)=&gt;t.scale(2/3).add(e.scale(1/3)),h=t=&gt;{let e,s,r,n,o,i,a,h=new g;return t.match(/(\w+\(\s*[^)]+\))+/g).forEach(t=&gt;{let l=t.match(/[\w.-]+/g),d=l.shift();switch(d){case&quot;translate&quot;:2===l.length?e=new g(1,0,0,1,l[0],l[1]):(console.error(&quot;mesh.js: translate does not have 2 arguments!&quot;),e=new g(1,0,0,1,0,0)),h=h.append(e);break;case&quot;scale&quot;:1===l.length?s=new g(l[0],0,0,l[0],0,0):2===l.length?s=new g(l[0],0,0,l[1],0,0):(console.error(&quot;mesh.js: scale does not have 1 or 2 arguments!&quot;),s=new g(1,0,0,1,0,0)),h=h.append(s);break;case&quot;rotate&quot;:if(3===l.length&amp;&amp;(e=new g(1,0,0,1,l[1],l[2]),h=h.append(e)),l[0]){r=l[0]*Math.PI/180;let t=Math.cos(r),e=Math.sin(r);Math.abs(t)&lt;1e-16&amp;&amp;(t=0),Math.abs(e)&lt;1e-16&amp;&amp;(e=0),a=new g(t,e,-e,t,0,0),h=h.append(a)}else console.error(&quot;math.js: No argument to rotate transform!&quot;);3===l.length&amp;&amp;(e=new g(1,0,0,1,-l[1],-l[2]),h=h.append(e));break;case&quot;skewX&quot;:l[0]?(r=l[0]*Math.PI/180,n=Math.tan(r),o=new g(1,0,n,1,0,0),h=h.append(o)):console.error(&quot;math.js: No argument to skewX transform!&quot;);break;case&quot;skewY&quot;:l[0]?(r=l[0]*Math.PI/180,n=Math.tan(r),i=new g(1,n,0,1,0,0),h=h.append(i)):console.error(&quot;math.js: No argument to skewY transform!&quot;);break;case&quot;matrix&quot;:6===l.length?h=h.append(new g(...l)):console.error(&quot;math.js: Incorrect number of arguments for matrix!&quot;);break;default:console.error(&quot;mesh.js: Unhandled transform type: &quot;+d)}}),h},l=t=&gt;{let e=[],s=t.split(/[ ,]+/);for(let t=0,r=s.length-1;t&lt;r;t+=2)e.push(new x(parseFloat(s[t]),parseFloat(s[t+1])));return e},d=(t,e)=&gt;{for(let s in e)t.setAttribute(s,e[s])},c=(t,e,s,r,n)=&gt;{let o,i,a=[0,0,0,0];for(let h=0;h&lt;3;++h)e[h]&lt;t[h]&amp;&amp;e[h]&lt;s[h]||t[h]&lt;e[h]&amp;&amp;s[h]&lt;e[h]?a[h]=0:(a[h]=.5*((e[h]-t[h])/r+(s[h]-e[h])/n),o=Math.abs(3*(e[h]-t[h])/r),i=Math.abs(3*(s[h]-e[h])/n),a[h]&gt;o?a[h]=o:a[h]&gt;i&amp;&amp;(a[h]=i));return a},u=[[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0],[-3,3,0,0,-2,-1,0,0,0,0,0,0,0,0,0,0],[2,-2,0,0,1,1,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[0,0,0,0,0,0,0,0,-3,3,0,0,-2,-1,0,0],[0,0,0,0,0,0,0,0,2,-2,0,0,1,1,0,0],[-3,0,3,0,0,0,0,0,-2,0,-1,0,0,0,0,0],[0,0,0,0,-3,0,3,0,0,0,0,0,-2,0,-1,0],[9,-9,-9,9,6,3,-6,-3,6,-6,3,-3,4,2,2,1],[-6,6,6,-6,-3,-3,3,3,-4,4,-2,2,-2,-2,-1,-1],[2,0,-2,0,0,0,0,0,1,0,1,0,0,0,0,0],[0,0,0,0,2,0,-2,0,0,0,0,0,1,0,1,0],[-6,6,6,-6,-4,-2,4,2,-3,3,-3,3,-2,-1,-2,-1],[4,-4,-4,4,2,2,-2,-2,2,-2,2,-2,1,1,1,1]],f=t=&gt;{let e=[];for(let s=0;s&lt;16;++s){e[s]=0;for(let r=0;r&lt;16;++r)e[s]+=u[s][r]*t[r]}return e},p=(t,e,s)=&gt;{const r=e*e,n=s*s,o=e*e*e,i=s*s*s;return t[0]+t[1]*e+t[2]*r+t[3]*o+t[4]*s+t[5]*s*e+t[6]*s*r+t[7]*s*o+t[8]*n+t[9]*n*e+t[10]*n*r+t[11]*n*o+t[12]*i+t[13]*i*e+t[14]*i*r+t[15]*i*o},y=t=&gt;{let e=[],s=[],r=[];for(let s=0;s&lt;4;++s)e[s]=[],e[s][0]=n(t[0][s],t[1][s],t[2][s],t[3][s]),e[s][1]=[],e[s][1].push(...n(...e[s][0][0])),e[s][1].push(...n(...e[s][0][1])),e[s][2]=[],e[s][2].push(...n(...e[s][1][0])),e[s][2].push(...n(...e[s][1][1])),e[s][2].push(...n(...e[s][1][2])),e[s][2].push(...n(...e[s][1][3]));for(let t=0;t&lt;8;++t){s[t]=[];for(let r=0;r&lt;4;++r)s[t][r]=[],s[t][r][0]=n(e[0][2][t][r],e[1][2][t][r],e[2][2][t][r],e[3][2][t][r]),s[t][r][1]=[],s[t][r][1].push(...n(...s[t][r][0][0])),s[t][r][1].push(...n(...s[t][r][0][1])),s[t][r][2]=[],s[t][r][2].push(...n(...s[t][r][1][0])),s[t][r][2].push(...n(...s[t][r][1][1])),s[t][r][2].push(...n(...s[t][r][1][2])),s[t][r][2].push(...n(...s[t][r][1][3]))}for(let t=0;t&lt;8;++t){r[t]=[];for(let e=0;e&lt;8;++e)r[t][e]=[],r[t][e][0]=s[t][0][2][e],r[t][e][1]=s[t][1][2][e],r[t][e][2]=s[t][2][2][e],r[t][e][3]=s[t][3][2][e]}return r};class x{constructor(t,e){this.x=t||0,this.y=e||0}toString(){return`(x=${this.x}, y=${this.y})`}clone(){return new x(this.x,this.y)}add(t){return new x(this.x+t.x,this.y+t.y)}scale(t){return void 0===t.x?new x(this.x*t,this.y*t):new x(this.x*t.x,this.y*t.y)}distSquared(t){let e=this.x-t.x,s=this.y-t.y;return e*e+s*s}transform(t){let e=this.x*t.a+this.y*t.c+t.e,s=this.x*t.b+this.y*t.d+t.f;return new x(e,s)}}class g{constructor(t,e,s,r,n,o){void 0===t?(this.a=1,this.b=0,this.c=0,this.d=1,this.e=0,this.f=0):(this.a=t,this.b=e,this.c=s,this.d=r,this.e=n,this.f=o)}toString(){return`affine: ${this.a} ${this.c} ${this.e} \n       ${this.b} ${this.d} ${this.f}`}append(t){t instanceof g||console.error(&quot;mesh.js: argument to Affine.append is not affine!&quot;);let e=this.a*t.a+this.c*t.b,s=this.b*t.a+this.d*t.b,r=this.a*t.c+this.c*t.d,n=this.b*t.c+this.d*t.d,o=this.a*t.e+this.c*t.f+this.e,i=this.b*t.e+this.d*t.f+this.f;return new g(e,s,r,n,o,i)}}class w{constructor(t,e){this.nodes=t,this.colors=e}paintCurve(t,e){if(o(this.nodes)&gt;r){const s=n(...this.nodes);let r=[[],[]],o=[[],[]];for(let t=0;t&lt;4;++t)r[0][t]=this.colors[0][t],r[1][t]=(this.colors[0][t]+this.colors[1][t])/2,o[0][t]=r[1][t],o[1][t]=this.colors[1][t];let i=new w(s[0],r),a=new w(s[1],o);i.paintCurve(t,e),a.paintCurve(t,e)}else{let s=Math.round(this.nodes[0].x);if(s&gt;=0&amp;&amp;s&lt;e){let r=4*(~~this.nodes[0].y*e+s);t[r]=Math.round(this.colors[0][0]),t[r+1]=Math.round(this.colors[0][1]),t[r+2]=Math.round(this.colors[0][2]),t[r+3]=Math.round(this.colors[0][3])}}}}class m{constructor(t,e){this.nodes=t,this.colors=e}split(){let t=[[],[],[],[]],e=[[],[],[],[]],s=[[[],[]],[[],[]]],r=[[[],[]],[[],[]]];for(let s=0;s&lt;4;++s){const r=n(this.nodes[0][s],this.nodes[1][s],this.nodes[2][s],this.nodes[3][s]);t[0][s]=r[0][0],t[1][s]=r[0][1],t[2][s]=r[0][2],t[3][s]=r[0][3],e[0][s]=r[1][0],e[1][s]=r[1][1],e[2][s]=r[1][2],e[3][s]=r[1][3]}for(let t=0;t&lt;4;++t)s[0][0][t]=this.colors[0][0][t],s[0][1][t]=this.colors[0][1][t],s[1][0][t]=(this.colors[0][0][t]+this.colors[1][0][t])/2,s[1][1][t]=(this.colors[0][1][t]+this.colors[1][1][t])/2,r[0][0][t]=s[1][0][t],r[0][1][t]=s[1][1][t],r[1][0][t]=this.colors[1][0][t],r[1][1][t]=this.colors[1][1][t];return[new m(t,s),new m(e,r)]}paint(t,e){let s,n=!1;for(let t=0;t&lt;4;++t)if((s=o([this.nodes[0][t],this.nodes[1][t],this.nodes[2][t],this.nodes[3][t]]))&gt;r){n=!0;break}if(n){let s=this.split();s[0].paint(t,e),s[1].paint(t,e)}else{new w([...this.nodes[0]],[...this.colors[0]]).paintCurve(t,e)}}}class b{constructor(t){this.readMesh(t),this.type=t.getAttribute(&quot;type&quot;)||&quot;bilinear&quot;}readMesh(t){let e=[[]],s=[[]],r=Number(t.getAttribute(&quot;x&quot;)),n=Number(t.getAttribute(&quot;y&quot;));e[0][0]=new x(r,n);let o=t.children;for(let t=0,r=o.length;t&lt;r;++t){e[3*t+1]=[],e[3*t+2]=[],e[3*t+3]=[],s[t+1]=[];let r=o[t].children;for(let n=0,o=r.length;n&lt;o;++n){let o=r[n].children;for(let r=0,i=o.length;r&lt;i;++r){let i=r;0!==t&amp;&amp;++i;let h,d=o[r].getAttribute(&quot;path&quot;),c=&quot;l&quot;;null!=d&amp;&amp;(c=(h=d.match(/\s*([lLcC])\s*(.*)/))[1]);let u=l(h[2]);switch(c){case&quot;l&quot;:0===i?(e[3*t][3*n+3]=u[0].add(e[3*t][3*n]),e[3*t][3*n+1]=a(e[3*t][3*n],e[3*t][3*n+3]),e[3*t][3*n+2]=a(e[3*t][3*n+3],e[3*t][3*n])):1===i?(e[3*t+3][3*n+3]=u[0].add(e[3*t][3*n+3]),e[3*t+1][3*n+3]=a(e[3*t][3*n+3],e[3*t+3][3*n+3]),e[3*t+2][3*n+3]=a(e[3*t+3][3*n+3],e[3*t][3*n+3])):2===i?(0===n&amp;&amp;(e[3*t+3][3*n+0]=u[0].add(e[3*t+3][3*n+3])),e[3*t+3][3*n+1]=a(e[3*t+3][3*n],e[3*t+3][3*n+3]),e[3*t+3][3*n+2]=a(e[3*t+3][3*n+3],e[3*t+3][3*n])):(e[3*t+1][3*n]=a(e[3*t][3*n],e[3*t+3][3*n]),e[3*t+2][3*n]=a(e[3*t+3][3*n],e[3*t][3*n]));break;case&quot;L&quot;:0===i?(e[3*t][3*n+3]=u[0],e[3*t][3*n+1]=a(e[3*t][3*n],e[3*t][3*n+3]),e[3*t][3*n+2]=a(e[3*t][3*n+3],e[3*t][3*n])):1===i?(e[3*t+3][3*n+3]=u[0],e[3*t+1][3*n+3]=a(e[3*t][3*n+3],e[3*t+3][3*n+3]),e[3*t+2][3*n+3]=a(e[3*t+3][3*n+3],e[3*t][3*n+3])):2===i?(0===n&amp;&amp;(e[3*t+3][3*n+0]=u[0]),e[3*t+3][3*n+1]=a(e[3*t+3][3*n],e[3*t+3][3*n+3]),e[3*t+3][3*n+2]=a(e[3*t+3][3*n+3],e[3*t+3][3*n])):(e[3*t+1][3*n]=a(e[3*t][3*n],e[3*t+3][3*n]),e[3*t+2][3*n]=a(e[3*t+3][3*n],e[3*t][3*n]));break;case&quot;c&quot;:0===i?(e[3*t][3*n+1]=u[0].add(e[3*t][3*n]),e[3*t][3*n+2]=u[1].add(e[3*t][3*n]),e[3*t][3*n+3]=u[2].add(e[3*t][3*n])):1===i?(e[3*t+1][3*n+3]=u[0].add(e[3*t][3*n+3]),e[3*t+2][3*n+3]=u[1].add(e[3*t][3*n+3]),e[3*t+3][3*n+3]=u[2].add(e[3*t][3*n+3])):2===i?(e[3*t+3][3*n+2]=u[0].add(e[3*t+3][3*n+3]),e[3*t+3][3*n+1]=u[1].add(e[3*t+3][3*n+3]),0===n&amp;&amp;(e[3*t+3][3*n+0]=u[2].add(e[3*t+3][3*n+3]))):(e[3*t+2][3*n]=u[0].add(e[3*t+3][3*n]),e[3*t+1][3*n]=u[1].add(e[3*t+3][3*n]));break;case&quot;C&quot;:0===i?(e[3*t][3*n+1]=u[0],e[3*t][3*n+2]=u[1],e[3*t][3*n+3]=u[2]):1===i?(e[3*t+1][3*n+3]=u[0],e[3*t+2][3*n+3]=u[1],e[3*t+3][3*n+3]=u[2]):2===i?(e[3*t+3][3*n+2]=u[0],e[3*t+3][3*n+1]=u[1],0===n&amp;&amp;(e[3*t+3][3*n+0]=u[2])):(e[3*t+2][3*n]=u[0],e[3*t+1][3*n]=u[1]);break;default:console.error(&quot;mesh.js: &quot;+c+&quot; invalid path type.&quot;)}if(0===t&amp;&amp;0===n||r&gt;0){let e=window.getComputedStyle(o[r]).stopColor.match(/^rgb\s*\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*\)$/i),a=window.getComputedStyle(o[r]).stopOpacity,h=255;a&amp;&amp;(h=Math.floor(255*a)),e&amp;&amp;(0===i?(s[t][n]=[],s[t][n][0]=Math.floor(e[1]),s[t][n][1]=Math.floor(e[2]),s[t][n][2]=Math.floor(e[3]),s[t][n][3]=h):1===i?(s[t][n+1]=[],s[t][n+1][0]=Math.floor(e[1]),s[t][n+1][1]=Math.floor(e[2]),s[t][n+1][2]=Math.floor(e[3]),s[t][n+1][3]=h):2===i?(s[t+1][n+1]=[],s[t+1][n+1][0]=Math.floor(e[1]),s[t+1][n+1][1]=Math.floor(e[2]),s[t+1][n+1][2]=Math.floor(e[3]),s[t+1][n+1][3]=h):3===i&amp;&amp;(s[t+1][n]=[],s[t+1][n][0]=Math.floor(e[1]),s[t+1][n][1]=Math.floor(e[2]),s[t+1][n][2]=Math.floor(e[3]),s[t+1][n][3]=h))}}e[3*t+1][3*n+1]=new x,e[3*t+1][3*n+2]=new x,e[3*t+2][3*n+1]=new x,e[3*t+2][3*n+2]=new x,e[3*t+1][3*n+1].x=(-4*e[3*t][3*n].x+6*(e[3*t][3*n+1].x+e[3*t+1][3*n].x)+-2*(e[3*t][3*n+3].x+e[3*t+3][3*n].x)+3*(e[3*t+3][3*n+1].x+e[3*t+1][3*n+3].x)+-1*e[3*t+3][3*n+3].x)/9,e[3*t+1][3*n+2].x=(-4*e[3*t][3*n+3].x+6*(e[3*t][3*n+2].x+e[3*t+1][3*n+3].x)+-2*(e[3*t][3*n].x+e[3*t+3][3*n+3].x)+3*(e[3*t+3][3*n+2].x+e[3*t+1][3*n].x)+-1*e[3*t+3][3*n].x)/9,e[3*t+2][3*n+1].x=(-4*e[3*t+3][3*n].x+6*(e[3*t+3][3*n+1].x+e[3*t+2][3*n].x)+-2*(e[3*t+3][3*n+3].x+e[3*t][3*n].x)+3*(e[3*t][3*n+1].x+e[3*t+2][3*n+3].x)+-1*e[3*t][3*n+3].x)/9,e[3*t+2][3*n+2].x=(-4*e[3*t+3][3*n+3].x+6*(e[3*t+3][3*n+2].x+e[3*t+2][3*n+3].x)+-2*(e[3*t+3][3*n].x+e[3*t][3*n+3].x)+3*(e[3*t][3*n+2].x+e[3*t+2][3*n].x)+-1*e[3*t][3*n].x)/9,e[3*t+1][3*n+1].y=(-4*e[3*t][3*n].y+6*(e[3*t][3*n+1].y+e[3*t+1][3*n].y)+-2*(e[3*t][3*n+3].y+e[3*t+3][3*n].y)+3*(e[3*t+3][3*n+1].y+e[3*t+1][3*n+3].y)+-1*e[3*t+3][3*n+3].y)/9,e[3*t+1][3*n+2].y=(-4*e[3*t][3*n+3].y+6*(e[3*t][3*n+2].y+e[3*t+1][3*n+3].y)+-2*(e[3*t][3*n].y+e[3*t+3][3*n+3].y)+3*(e[3*t+3][3*n+2].y+e[3*t+1][3*n].y)+-1*e[3*t+3][3*n].y)/9,e[3*t+2][3*n+1].y=(-4*e[3*t+3][3*n].y+6*(e[3*t+3][3*n+1].y+e[3*t+2][3*n].y)+-2*(e[3*t+3][3*n+3].y+e[3*t][3*n].y)+3*(e[3*t][3*n+1].y+e[3*t+2][3*n+3].y)+-1*e[3*t][3*n+3].y)/9,e[3*t+2][3*n+2].y=(-4*e[3*t+3][3*n+3].y+6*(e[3*t+3][3*n+2].y+e[3*t+2][3*n+3].y)+-2*(e[3*t+3][3*n].y+e[3*t][3*n+3].y)+3*(e[3*t][3*n+2].y+e[3*t+2][3*n].y)+-1*e[3*t][3*n].y)/9}}this.nodes=e,this.colors=s}paintMesh(t,e){let s=(this.nodes.length-1)/3,r=(this.nodes[0].length-1)/3;if(&quot;bilinear&quot;===this.type||s&lt;2||r&lt;2){let n;for(let o=0;o&lt;s;++o)for(let s=0;s&lt;r;++s){let r=[];for(let t=3*o,e=3*o+4;t&lt;e;++t)r.push(this.nodes[t].slice(3*s,3*s+4));let i=[];i.push(this.colors[o].slice(s,s+2)),i.push(this.colors[o+1].slice(s,s+2)),(n=new m(r,i)).paint(t,e)}}else{let n,o,a,h,l,d,u;const x=s,g=r;s++,r++;let w=new Array(s);for(let t=0;t&lt;s;++t){w[t]=new Array(r);for(let e=0;e&lt;r;++e)w[t][e]=[],w[t][e][0]=this.nodes[3*t][3*e],w[t][e][1]=this.colors[t][e]}for(let t=0;t&lt;s;++t)for(let e=0;e&lt;r;++e)0!==t&amp;&amp;t!==x&amp;&amp;(n=i(w[t-1][e][0],w[t][e][0]),o=i(w[t+1][e][0],w[t][e][0]),w[t][e][2]=c(w[t-1][e][1],w[t][e][1],w[t+1][e][1],n,o)),0!==e&amp;&amp;e!==g&amp;&amp;(n=i(w[t][e-1][0],w[t][e][0]),o=i(w[t][e+1][0],w[t][e][0]),w[t][e][3]=c(w[t][e-1][1],w[t][e][1],w[t][e+1][1],n,o));for(let t=0;t&lt;r;++t){w[0][t][2]=[],w[x][t][2]=[];for(let e=0;e&lt;4;++e)n=i(w[1][t][0],w[0][t][0]),o=i(w[x][t][0],w[x-1][t][0]),w[0][t][2][e]=n&gt;0?2*(w[1][t][1][e]-w[0][t][1][e])/n-w[1][t][2][e]:0,w[x][t][2][e]=o&gt;0?2*(w[x][t][1][e]-w[x-1][t][1][e])/o-w[x-1][t][2][e]:0}for(let t=0;t&lt;s;++t){w[t][0][3]=[],w[t][g][3]=[];for(let e=0;e&lt;4;++e)n=i(w[t][1][0],w[t][0][0]),o=i(w[t][g][0],w[t][g-1][0]),w[t][0][3][e]=n&gt;0?2*(w[t][1][1][e]-w[t][0][1][e])/n-w[t][1][3][e]:0,w[t][g][3][e]=o&gt;0?2*(w[t][g][1][e]-w[t][g-1][1][e])/o-w[t][g-1][3][e]:0}for(let s=0;s&lt;x;++s)for(let r=0;r&lt;g;++r){let n=i(w[s][r][0],w[s+1][r][0]),o=i(w[s][r+1][0],w[s+1][r+1][0]),c=i(w[s][r][0],w[s][r+1][0]),x=i(w[s+1][r][0],w[s+1][r+1][0]),g=[[],[],[],[]];for(let t=0;t&lt;4;++t){(d=[])[0]=w[s][r][1][t],d[1]=w[s+1][r][1][t],d[2]=w[s][r+1][1][t],d[3]=w[s+1][r+1][1][t],d[4]=w[s][r][2][t]*n,d[5]=w[s+1][r][2][t]*n,d[6]=w[s][r+1][2][t]*o,d[7]=w[s+1][r+1][2][t]*o,d[8]=w[s][r][3][t]*c,d[9]=w[s+1][r][3][t]*x,d[10]=w[s][r+1][3][t]*c,d[11]=w[s+1][r+1][3][t]*x,d[12]=0,d[13]=0,d[14]=0,d[15]=0,u=f(d);for(let e=0;e&lt;9;++e){g[t][e]=[];for(let s=0;s&lt;9;++s)g[t][e][s]=p(u,e/8,s/8),g[t][e][s]&gt;255?g[t][e][s]=255:g[t][e][s]&lt;0&amp;&amp;(g[t][e][s]=0)}}h=[];for(let t=3*s,e=3*s+4;t&lt;e;++t)h.push(this.nodes[t].slice(3*r,3*r+4));l=y(h);for(let s=0;s&lt;8;++s)for(let r=0;r&lt;8;++r)(a=new m(l[s][r],[[[g[0][s][r],g[1][s][r],g[2][s][r],g[3][s][r]],[g[0][s][r+1],g[1][s][r+1],g[2][s][r+1],g[3][s][r+1]]],[[g[0][s+1][r],g[1][s+1][r],g[2][s+1][r],g[3][s+1][r]],[g[0][s+1][r+1],g[1][s+1][r+1],g[2][s+1][r+1],g[3][s+1][r+1]]]])).paint(t,e)}}}transform(t){if(t instanceof x)for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].add(t);else if(t instanceof g)for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].transform(t)}scale(t){for(let e=0,s=this.nodes.length;e&lt;s;++e)for(let s=0,r=this.nodes[0].length;s&lt;r;++s)this.nodes[e][s]=this.nodes[e][s].scale(t)}}document.querySelectorAll(&quot;rect,circle,ellipse,path,text&quot;).forEach((r,n)=&gt;{let o=r.getAttribute(&quot;id&quot;);o||(o=&quot;patchjs_shape&quot;+n,r.setAttribute(&quot;id&quot;,o));const i=r.style.fill.match(/^url\(\s*&quot;?\s*#([^\s&quot;]+)&quot;?\s*\)/),a=r.style.stroke.match(/^url\(\s*&quot;?\s*#([^\s&quot;]+)&quot;?\s*\)/);if(i&amp;&amp;i[1]){const a=document.getElementById(i[1]);if(a&amp;&amp;&quot;meshgradient&quot;===a.nodeName){const i=r.getBBox();let l=document.createElementNS(s,&quot;canvas&quot;);d(l,{width:i.width,height:i.height});const c=l.getContext(&quot;2d&quot;);let u=c.createImageData(i.width,i.height);const f=new b(a);&quot;objectBoundingBox&quot;===a.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;f.scale(new x(i.width,i.height));const p=a.getAttribute(&quot;gradientTransform&quot;);null!=p&amp;&amp;f.transform(h(p)),&quot;userSpaceOnUse&quot;===a.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;f.transform(new x(-i.x,-i.y)),f.paintMesh(u.data,l.width),c.putImageData(u,0,0);const y=document.createElementNS(t,&quot;image&quot;);d(y,{width:i.width,height:i.height,x:i.x,y:i.y});let g=l.toDataURL();y.setAttributeNS(e,&quot;xlink:href&quot;,g),r.parentNode.insertBefore(y,r),r.style.fill=&quot;none&quot;;const w=document.createElementNS(t,&quot;use&quot;);w.setAttributeNS(e,&quot;xlink:href&quot;,&quot;#&quot;+o);const m=&quot;patchjs_clip&quot;+n,M=document.createElementNS(t,&quot;clipPath&quot;);M.setAttribute(&quot;id&quot;,m),M.appendChild(w),r.parentElement.insertBefore(M,r),y.setAttribute(&quot;clip-path&quot;,&quot;url(#&quot;+m+&quot;)&quot;),u=null,l=null,g=null}}if(a&amp;&amp;a[1]){const o=document.getElementById(a[1]);if(o&amp;&amp;&quot;meshgradient&quot;===o.nodeName){const i=parseFloat(r.style.strokeWidth.slice(0,-2))*(parseFloat(r.style.strokeMiterlimit)||parseFloat(r.getAttribute(&quot;stroke-miterlimit&quot;))||1),a=r.getBBox(),l=Math.trunc(a.width+i),c=Math.trunc(a.height+i),u=Math.trunc(a.x-i/2),f=Math.trunc(a.y-i/2);let p=document.createElementNS(s,&quot;canvas&quot;);d(p,{width:l,height:c});const y=p.getContext(&quot;2d&quot;);let g=y.createImageData(l,c);const w=new b(o);&quot;objectBoundingBox&quot;===o.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;w.scale(new x(l,c));const m=o.getAttribute(&quot;gradientTransform&quot;);null!=m&amp;&amp;w.transform(h(m)),&quot;userSpaceOnUse&quot;===o.getAttribute(&quot;gradientUnits&quot;)&amp;&amp;w.transform(new x(-u,-f)),w.paintMesh(g.data,p.width),y.putImageData(g,0,0);const M=document.createElementNS(t,&quot;image&quot;);d(M,{width:l,height:c,x:0,y:0});let S=p.toDataURL();M.setAttributeNS(e,&quot;xlink:href&quot;,S);const k=&quot;pattern_clip&quot;+n,A=document.createElementNS(t,&quot;pattern&quot;);d(A,{id:k,patternUnits:&quot;userSpaceOnUse&quot;,width:l,height:c,x:u,y:f}),A.appendChild(M),o.parentNode.appendChild(A),r.style.stroke=&quot;url(#&quot;+k+&quot;)&quot;,g=null,p=null,S=null}}})}();
+</script>
+</svg>

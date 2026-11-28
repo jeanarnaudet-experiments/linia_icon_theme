@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 33.866667 33.866665"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   sodipodi:docname="document-print-symbolic.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#949494"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#7d7d7d"
+     inkscape:document-units="px"
+     inkscape:zoom="5.5696301"
+     inkscape:cx="64.366932"
+     inkscape:cy="63.918069"
+     inkscape:window-width="1556"
+     inkscape:window-height="957"
+     inkscape:window-x="46"
+     inkscape:window-y="65"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,0.9928472,0,1 @ F,0,0,1,0,4.2136626,0,1 @ F,0,0,1,0,4.1329047,0,1 @ F,0,0,1,0,0.81232969,0,1 @ F,0,0,1,0,0,0,1"
+       radius="0"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g5"
+       transform="translate(-0.4299483,2.3727859)">
+      <path
+         style="fill:#bebebe;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+         d="m 8.5976563,15.8125 a 0.52921795,0.52921795 0 0 0 -0.5292969,0.529297 v 9.310547 a 0.52921795,0.52921795 0 0 0 0.5292969,0.529297 H 26.269531 a 0.52921795,0.52921795 0 0 0 0.529297,-0.529297 V 16.341797 A 0.52921795,0.52921795 0 0 0 26.269531,15.8125 Z m 0.5292968,1.058594 H 25.740234 v 8.251953 H 9.1269531 Z"
+         id="rect2" />
+      <path
+         style="fill:#bebebe;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+         d="m 8.3457031,7.6425781 c -2.6131238,0 -4.7421877,2.1290637 -4.7421875,4.7421879 v 7.572265 c 2e-7,0.834317 0.6871681,1.521485 1.5214844,1.521485 H 8.3613281 A 0.52916503,0.52916503 0 0 0 8.890625,20.949219 0.52916503,0.52916503 0 0 0 8.3613281,20.419922 H 5.125 c -0.2623523,0 -0.4628906,-0.200538 -0.4628906,-0.462891 v -7.572265 c -2e-7,-2.04116 1.642434,-3.6855473 3.6835937,-3.6855472 H 26.460937 c 1.996559,-2e-7 3.603516,1.6069572 3.603516,3.6035152 v 7.882813 c 0,0.162655 -0.120548,0.283203 -0.283203,0.283203 h -3.511719 a 0.52916503,0.52916503 0 0 0 -0.529297,0.527344 0.52916503,0.52916503 0 0 0 0.529297,0.529297 h 3.511719 c 0.73462,0 1.341797,-0.605224 1.341797,-1.339844 v -7.882813 c 0,-2.5685221 -2.093587,-4.6601561 -4.66211,-4.6601559 z"
+         id="path2" />
+      <path
+         style="fill:#bebebe;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+         d="M 9.6914063,2.9394531 A 0.52921795,0.52921795 0 0 0 9.1621094,3.46875 V 8.1699219 A 0.52916503,0.52916503 0 0 0 9.6914063,8.6992188 0.52916503,0.52916503 0 0 0 10.220703,8.1699219 V 3.9960938 h 14 v 4.03125 A 0.52916503,0.52916503 0 0 0 24.75,8.5566406 0.52916503,0.52916503 0 0 0 25.279297,8.0273438 V 3.46875 A 0.52921795,0.52921795 0 0 0 24.75,2.9394531 Z"
+         id="path3" />
+      <path
+         id="path4"
+         style="fill:#bebebe;stroke-width:1.05833;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+         d="m 28.385632,10.825669 a 0.97384536,0.97384536 0 0 1 -0.541181,1.265335 0.97384536,0.97384536 0 0 1 -1.266132,-0.539312 0.97384536,0.97384536 0 0 1 0.537442,-1.266927 0.97384536,0.97384536 0 0 1 1.267719,0.53557" />
+    </g>
+  </g>
+</svg>

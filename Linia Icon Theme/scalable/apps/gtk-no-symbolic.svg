@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="gtk-no-symbolic.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect9"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect6"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect4"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="5.8359375"
+     inkscape:cx="36.069612"
+     inkscape:cy="72.396252"
+     inkscape:window-width="1920"
+     inkscape:window-height="992"
+     inkscape:window-x="0"
+     inkscape:window-y="20"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     style="opacity:1;fill:#bebebe;fill-opacity:1;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers"
+     d="M 64.694798,15.046968 C 58.353854,14.950608 51.891258,16.095577 45.649877,18.628999 20.684352,28.762686 8.606855,57.289392 18.68308,82.312593 28.759306,107.33579 57.220986,119.4837 82.216284,109.42392 107.21158,99.364143 119.37299,70.873297 109.37058,45.820405 a 2,2 0 0 0 -0.0781,-0.0332 2,2 0 0 0 -0.0293,-0.234375 C 101.6507,26.80786 83.717633,15.336043 64.694798,15.046968 Z m -0.04102,3.986328 C 82.119584,19.285993 98.5523,29.810478 105.55613,47.056733 a 2,2 0 0 0 0.10156,0.04297 2,2 0 0 0 -0.002,0.203125 c 9.2027,23.049889 -1.94451,49.157808 -24.933602,58.410152 -22.989093,9.25235 -49.057513,-1.87198 -58.328126,-24.894527 -9.270611,-23.02255 1.798035,-49.162089 24.759766,-58.482422 5.740433,-2.330083 11.678065,-3.386967 17.5,-3.302734 z"
+     id="path2" />
+  <path
+     style="fill:#bebebe;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     d="m 87.246094,37.566406 a 3.5,3.5 0 0 0 -2.47461,1.029297 L 38.820312,84.679687 a 3.5,3.5 0 0 0 0.0078,4.949219 3.5,3.5 0 0 0 4.949219,-0.0078 L 89.728516,43.537109 a 3.5,3.5 0 0 0 -0.0059,-4.949218 3.5,3.5 0 0 0 -2.476562,-1.021485 z"
+     id="path1" />
+  <path
+     style="fill:#bebebe;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     d="m 40.386719,37.349609 a 3.5,3.5 0 0 0 -2.462891,1.048828 3.5,3.5 0 0 0 0.04687,4.951172 l 47.15625,46.25 a 3.5,3.5 0 0 0 4.949219,-0.04687 3.5,3.5 0 0 0 -0.04687,-4.951172 l -47.15625,-46.25 a 3.5,3.5 0 0 0 -2.486328,-1.001953 z"
+     id="path3" />
+</svg>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1" /><path
+     style="fill:#bebebe;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"
+     d="M 64.095703,36.419922 9.4570313,62.03125 a 1.50015,1.50015 0 0 0 -0.021484,2.707031 L 64.316406,91.568359 a 1.50015,1.50015 0 0 0 1.341797,-0.01172 L 118.58984,64.482422 a 1.50015,1.50015 0 0 0 -0.0371,-2.689453 L 65.376953,36.425781 a 1.50015,1.50015 0 0 0 -1.28125,-0.0059 z M 64.726562,39.4375 114.51953,63.193359 64.960937,88.544922 13.566406,63.417969 Z"
+     id="path16" /></svg>

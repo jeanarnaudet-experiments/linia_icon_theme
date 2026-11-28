@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   id="svg7384"
+   height="128"
+   width="128"
+   version="1.1"
+   viewBox="0 0 128 128"
+   xml:space="preserve"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"><defs
+     id="defs9" /><metadata
+     id="metadata90"><rdf:RDF><cc:Work
+         rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /><dc:title>Gnome Symbolic Icon Theme</dc:title></cc:Work></rdf:RDF></metadata><title
+     id="title9167">Gnome Symbolic Icon Theme</title><g
+     id="g5"
+     transform="matrix(1.337599,0,0,1.337599,-27.119966,-12.293707)"><path
+       style="fill:#8ec1f9;fill-opacity:1;stroke:#032f66;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.988235;paint-order:fill markers stroke"
+       id="path4"
+       d="M 62.750001,52.500001 23.244955,52.058249 -16.260092,51.616498 3.8749992,17.625 24.010091,-16.366499 43.380046,18.066751 Z"
+       transform="matrix(0.0095242,-0.99995464,-0.99995464,-0.0095242,85.774856,80.777516)" /><path
+       style="fill:#5599e2;fill-opacity:1;stroke:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.988235;paint-order:fill markers stroke"
+       id="path5"
+       d="M 62.750001,52.500001 23.244955,52.058249 -16.260092,51.616498 3.8749992,17.625 24.010091,-16.366499 43.380046,18.066751 Z"
+       transform="matrix(0.00730609,-0.76707281,-0.76707281,-0.00730609,79.187746,75.29773)" /></g></svg>

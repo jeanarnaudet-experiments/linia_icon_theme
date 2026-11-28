@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1"
+   width="128"
+   height="128"
+   viewBox="0 0 128 128"
+   xml:space="preserve"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1"><linearGradient
+       id="linearGradient8"><stop
+         style="stop-color:#707070;stop-opacity:1;"
+         offset="0"
+         id="stop8" /><stop
+         style="stop-color:#efefef;stop-opacity:1;"
+         offset="1"
+         id="stop9" /></linearGradient><linearGradient
+       id="linearGradient7"><stop
+         style="stop-color:#d2d2d2;stop-opacity:1;"
+         offset="0.99989998"
+         id="stop7" /></linearGradient><linearGradient
+       xlink:href="#linearGradient7"
+       id="linearGradient2"
+       x1="79.078865"
+       y1="110.4855"
+       x2="135.12387"
+       y2="165.04218"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1.4158816,0.00280033,-0.00280033,1.4158816,-90.047539,-130.67778)" /><linearGradient
+       xlink:href="#linearGradient8"
+       id="linearGradient9"
+       x1="108.72289"
+       y1="182.36143"
+       x2="192"
+       y2="181.59035"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.90298525,0,0,0.89452231,-72.560021,-93.273977)" /></defs><g
+     id="g1"><path
+       id="rect1"
+       style="fill:url(#linearGradient2);stroke:#000000;stroke-width:2.94332;stroke-linecap:square;stroke-dashoffset:3.85;paint-order:fill markers stroke"
+       d="m 23.402466,23.307764 78.836984,0.155923 c 2.15069,0.0043 3.8787,1.739104 3.87445,3.8898 l -0.1506,76.149363 c -0.005,2.15069 -1.73911,3.87869 -3.88981,3.87445 l -78.836988,-0.15594 c -2.150697,-0.005 -3.878697,-1.73911 -3.874442,-3.8898 l 0.150608,-76.149353 c 0.0043,-2.150696 1.739104,-3.878696 3.889798,-3.874443 z" /><path
+       id="path1"
+       style="fill:url(#linearGradient9);fill-opacity:1;stroke:none;stroke-width:2.64529;stroke-linecap:square;stroke-dashoffset:3.85;paint-order:fill markers stroke"
+       d="m 27.251453,27.934274 71.188626,0.139474 c 1.942041,0.0035 3.502411,1.555663 3.498571,3.479513 l -0.13599,68.117299 c -0.005,1.92382 -1.57039,3.46958 -3.512441,3.46578 l -71.188626,-0.13951 c -1.942049,-0.004 -3.502408,-1.55565 -3.498571,-3.479499 l 0.135999,-68.117285 c 0.0036,-1.923848 1.570391,-3.469583 3.512432,-3.465772 z" /></g></svg>
